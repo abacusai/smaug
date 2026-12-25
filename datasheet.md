@@ -9,7 +9,7 @@ Jump to section:
 - [Dataset Composition](#dataset-composition)
 - [Collection Process](#collection-process)
 - [Data Preprocessing](#data-preprocessing)
-- [Data Distribution](#data-distribution)
+- [Dataset Distribution](#dataset-distribution)
 - [Dataset Maintenance](#dataset-maintenance)
 - [Legal and Ethical Considerations](#legal-and-ethical-considerations)
 
@@ -134,11 +134,11 @@ None.
 
 ### How will the dataset be distributed? (e.g., tarball on website, API, GitHub; does the data have a DOI and is it archived redundantly?)
  
-The datasets are available on an anonymous google drive in our README.
+The datasets are available on Hugging Face: [ARC](https://huggingface.co/datasets/abacusai/ARC_DPO_FewShot), [HellaSwag](https://huggingface.co/datasets/abacusai/HellaSwag_DPO_FewShot), and [MetaMath](https://huggingface.co/datasets/abacusai/MetaMath_DPO_FewShot).
 
 ### When will the dataset be released/first distributed? What license (if any) is it distributed under?
  
-The datasets are public (anonymously) as of February 15, 2024, distributed under the Apache License 2.0.
+The datasets have been public since February 2024, distributed under the Apache License 2.0.
 
 ### Are there any copyrights on the data?
  
@@ -160,7 +160,7 @@ The authors of this work are supporting/hosting/maintaining the dataset.
 
 ### Will the dataset be updated? If so, how often and by whom?
  
-We have no updates currently planned. We welcome updates from the open-source community. After the reviewing period, we will host the datasets on a public github. If any community member has an improvement, they may open a pull request to include their method.
+We have no updates currently planned. We welcome updates from the open-source community. If any community member has an improvement, they may open a pull request to include their method.
 
 ### How will updates be communicated? (e.g., mailing list, GitHub)
  
